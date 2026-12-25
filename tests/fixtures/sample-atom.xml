@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>示例 Atom</title>
+  <entry>
+    <title>SQLite 入门</title>
+    <link rel="alternate" href="https://example.test/sqlite"/>
+    <published>2026-12-24T08:00:00Z</published>
+    <summary type="html">&lt;p&gt;用 SQLite 保存课堂数据。&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Python 课程笔记</title>
+    <link rel="alternate" href="https://example.test/python-notes-copy"/>
+    <updated>2026-12-24T13:00:00Z</updated>
+    <summary>另一处转载的 Python 笔记。</summary>
+  </entry>
+</feed>

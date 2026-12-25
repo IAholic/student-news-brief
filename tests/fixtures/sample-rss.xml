@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>示例 RSS</title>
+    <item>
+      <title>Python 课程笔记</title>
+      <link>https://example.test/python-notes</link>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>整理一份 Python 练习。</description>
+    </item>
+    <item>
+      <title>校园食堂菜单</title>
+      <link>https://example.test/menu</link>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 GMT</pubDate>
+      <description>今天有面条。</description>
+    </item>
+    <item>
+      <title>旧的 Python 通知</title>
+      <link>https://example.test/old</link>
+      <pubDate>Mon, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>很早以前的 Python 消息。</description>
+    </item>
+  </channel>
+</rss>

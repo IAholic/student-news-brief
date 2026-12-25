@@ -1,0 +1,14 @@
+test_below_threshold_excluded (test_newsbrief.BriefTests.test_below_threshold_excluded) ... ok
+test_normalize_title (test_newsbrief.BriefTests.test_normalize_title) ... ok
+test_sql_does_not_match_sqlite (test_newsbrief.BriefTests.test_sql_does_not_match_sqlite) ... ok
+test_title_scores_more_than_summary (test_newsbrief.BriefTests.test_title_scores_more_than_summary) ... ok
+test_window_threshold_and_dedup (test_newsbrief.BriefTests.test_window_threshold_and_dedup) ... ok
+test_load_folder (test_newsbrief.FeedTests.test_load_folder) ... ok
+test_parse_atom_and_unescape (test_newsbrief.FeedTests.test_parse_atom_and_unescape) ... ok
+test_parse_rss (test_newsbrief.FeedTests.test_parse_rss) ... ok
+test_strip_html (test_newsbrief.FeedTests.test_strip_html) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
